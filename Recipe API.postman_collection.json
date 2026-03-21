@@ -1,0 +1,153 @@
+{
+  "info": {
+    "_postman_id": "2e8db589-9545-4e6d-b6a4-a33516d919e1",
+    "name": "Recipe API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52402084",
+    "_collection_link": "https://go.postman.co/collection/52402084-2e8db589-9545-4e6d-b6a4-a33516d919e1?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "create recipe",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"recipeName\": \"milkshake\" ,\r\n    \"ingredients\": [\"milk\" ,\"ice cream\" , \"chocolate\"],\r\n    \"time\": 10\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5004/recipes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5004",
+          "path": [
+            "recipes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get all recipes",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"recipeName\": \"milkshake\" ,\r\n    \"ingredients\": [\"milk\" ,\"ice cream\" , \"chocolate\"],\r\n    \"time\": 10\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5004/recipes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5004",
+          "path": [
+            "recipes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get recipe by id",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"recipeName\": \"milkshake\" ,\r\n    \"ingredients\": [\"milk\" ,\"ice cream\" , \"chocolate\"],\r\n    \"time\": 10\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5004/recipes/69bd2aa35619e7e09c8fe6d0",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5004",
+          "path": [
+            "recipes",
+            "69bd2aa35619e7e09c8fe6d0"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "update recipe",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"recipeName\": \"updated maggie\" ,\r\n    \"ingredients\": [\"noodles\" ,\"veggies\" ],\r\n    \"time\": 10\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5004/recipes/69bd2b015619e7e09c8fe6d6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5004",
+          "path": [
+            "recipes",
+            "69bd2b015619e7e09c8fe6d6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"recipeName\": \"milkshake\" ,\r\n    \"ingredients\": [\"milk\" ,\"ice cream\" , \"chocolate\"],\r\n    \"time\": 10\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5004/recipes/69bd2aa35619e7e09c8fe6d0",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5004",
+          "path": [
+            "recipes",
+            "69bd2aa35619e7e09c8fe6d0"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get recipes",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
